@@ -1,0 +1,18 @@
+{
+    "name": "fordimalanda/securephp-demo",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Fordimalanda\\SecurephpDemo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "fordimalanda",
+            "email": "fordimalanda7@gmail.com"
+        }
+    ],
+    "require": {
+        "securephp/securephp": "^1.0"
+    }
+}
