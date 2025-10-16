@@ -1,2 +1,10 @@
-# securephp-demo
-Projet de démonstration pour utiliser SecurePHP, une librairie PHP sécurisant les formulaires et sessions contre XSS, CSRF et autres attaques.
+# SecurePHP Demo
+
+Mini-projet de démonstration pour utiliser [SecurePHP](https://packagist.org/packages/securephp/securephp).
+
+## Installation
+
+```bash
+git clone https://github.com/securephp/securephp-demo.git
+cd securephp-demo
+composer install
